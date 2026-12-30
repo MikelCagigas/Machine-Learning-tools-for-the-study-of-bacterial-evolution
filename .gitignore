@@ -1,0 +1,26 @@
+# Only the data guide belongs in version control.
+/data/*
+!/data/README.md
+/outputs/
+*.csv
+*.tsv
+*.bed
+*.xlsx
+*.rds
+*.RData
+*.parquet
+*.zip
+*.pdf
+*.docx
+*.pptx
+*.lnk
+
+# Private and machine-local files
+.env
+.venv/
+.Renviron
+.Rhistory
+.Rproj.user/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
